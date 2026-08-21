@@ -10,6 +10,6 @@
     "serve": "npx --yes serve public"
   },
   "devDependencies": {
-    "@gouvfr/dsfr": "1.14.4"
+    "@gouvfr/dsfr": "1.15.2"
   }
 }
